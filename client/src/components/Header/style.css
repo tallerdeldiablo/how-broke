@@ -5,3 +5,35 @@
 .pullout {
     background-color: rgba(255, 217, 0, 0.899);
 }
+
+/* Keep the mobile navigation compact and in a single row. */
+@media (max-width: 767.98px) {
+    .navbar.bgcolor {
+        padding: 8px 0;
+    }
+    .navbar.bgcolor > .container-fluid {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .navbar.bgcolor > .container-fluid > .navbar-brand:empty {
+        display: none;
+    }
+    .navbar.bgcolor > .container-fluid > img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-height: 48px;
+        max-width: calc(100% - 60px);
+        min-width: 0;
+        object-fit: contain;
+        object-position: left center;
+    }
+    .navbar.bgcolor .navbar-toggler {
+        flex: 0 0 auto;
+        margin-left: auto;
+    }
+    .app-with-footer .help-footer {
+        padding: 7px 16px calc(7px + env(safe-area-inset-bottom));
+    }
+}
